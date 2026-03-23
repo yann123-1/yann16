@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  /* 共同樣式：讓文字粗體並增加一些內距 */
+  p {
+    font-family: serif;
+    font-weight: bold;
+    font-size: 24px;
+    padding: 10px;
+    margin: 20px;
+  }
+
+  /* 第一個：雙線橘紅邊框 + 淺藍背景 */
+  p.box1 {
+    border: 10px double #FF4500; /* double 產生雙線效果 */
+    background-color: #ADD8E6;  /* LightBlue */
+  }
+
+  /* 第二個：藍色邊框 + 大圓角 + 黃色背景 */
+  p.box2 {
+    border: 3px solid #6495ED;  /* CornflowerBlue */
+    border-radius: 10px;        /* 較大的圓角值 */
+    background-color: #FFFF00;  /* Yellow */
+  }
+
+  /* 第三個：灰色點狀邊框 + 綠色背景 */
+  p.box3 {
+    border: 8px dotted #808080; /* dotted 產生點狀效果 */
+    background-color: #66BB6A;  /* Greenish background */
+    color: black;
+  }
+</style>
+</head>
+<body>
+
+  <p class="box1">Hello World</p>
+  <p class="box2">Hello World</p>
+  <p class="box3">Hello World</p>
+
+</body>
+</html>
